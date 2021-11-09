@@ -1,15 +1,14 @@
-# Translation Guide/Documentation
-
-## General workflow when you have everything setup and are translating:
+### An Overview of the General workflow when you have everything setup and are translating:
+### (* Just for reference and won't be present in final guide)
 
 1. Make changes to a .po file with Poedit.
 1. Save and automatically compile into a .mo file.
-1. Copy and paste .mo file to files/lang in fheroes2 installation folder.
+1. Copy and paste .mo file into files/lang in fheroes2 installation folder.
 1. Startup game. (The language will already be set in this case since basic setup should be already done.)
 
 ***
 
-## _Grouping the documentation into categories:_
+## _Let's Group the documentation into categories to use same style as rest of the wiki:_
 
 ***
 
