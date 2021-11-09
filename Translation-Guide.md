@@ -25,7 +25,7 @@ Terminology:
 
 Info:
 
-* Currently non-English accents and characters will be replaced with white space (or no?)
+* Currently non-English accents and characters will be replaced with white space (or not?)
 * * You should still make the translation using the language specific characters so that no change is needed when the characters are supported.
 * The recent language select implementation by ihhub
 * Setting language using fheroes.cfg in /appdata/fheroes2
