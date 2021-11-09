@@ -8,7 +8,7 @@
 
 ***
 
-## _Let's Group the documentation into categories to use same style as rest of the wiki:_
+## _Let's group the documentation into categories in the same style as rest of the wiki:_
 
 ***
 
