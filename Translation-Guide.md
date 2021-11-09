@@ -1,37 +1,59 @@
 # Translation Guide/Documentation
 
-## General workflow:
-1. Make changes to a .po file.
-1. Compile a .mo file.
-1. Move .mo to files/lang.
-1. Startup game.
+## General workflow when you have everything setup and are translating:
+
+1. Make changes to a .po file with Poedit.
+1. Save and automatically compile into a .mo file.
+1. Copy and paste .mo file to files/lang in fheroes2 installation folder.
+1. Startup game. (The language will already be set in this case since basic setup should be already done.)
 
 ***
 
-# Group the documentation in categories:
+## _Grouping the documentation into categories:_
+
+***
 
 ## Terminology/General information:
+
+Terminology:
+
 
 * .po/.mo/.pot
 * MO file goes in files/lang folder of installation.
 * PO file is found in files/lang of github source.
 * A String/Key
-* Currently non-English accents and characters will be replaced with white space (?)
-* Current language select implementation
-* Switching language using fheroes.cfg in /appdata/fheroes2
+* ISO Abbreviation
+
+Info:
+
+* Currently non-English accents and characters will be replaced with white space (or no?)
+* * You should still make the translation using the language specific characters so that no change is needed when the characters are supported.
+* The recent language select implementation by ihhub
+* Setting language using fheroes.cfg in /appdata/fheroes2
 
 ## Translation Program and Environment Setup:
 
 Windows/Linux/Mac:
 * Poedit - https://poedit.net/download
+* Posting a PR with the translation on github (Ex. Github Desktop for Windows.)
+
+* Usage of Poedit:
+* * Set Poedit to automatically compile to mo when saving
+* * Warnings and what to ignore (e.g. strings starting with % will give warning but can be ignored)
+
+_In case compiling to .mo using makefile is still necessary:_
 
 Windows:
 * Cygwin64 (still needed?) – with packages: gettext -dlevel, sed, iconv, make.
 
 
 Linux:
+* A way to compile using the makefile and installing the necessary packages.
 
 Mac:
+* A way to compile using the makefile and installing the necessary packages.
+
+
 
 ## Translation tips:
 
@@ -40,11 +62,7 @@ Mac:
 * Placeholder references like %{race}
 * #Fuzzy comments
 * Context using pipes – e.g. speed|Very Fast
-* \n – newline character
-* Should usually match English string.
-* Usage of Poedit:
-* Compile mo with poedit
-* Warnings and what to ignore (e.g. strings starting with %)
+* \n – newline character - Usage should usually match English string.
 * Look at other language files
 * Look at other New World Computing Heroes series games.
 * Ask for help in translation channel in fheroes2 Discord server
