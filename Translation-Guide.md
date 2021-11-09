@@ -57,7 +57,6 @@ Mac:
 ## Translation tips:
 
 * Staying within a certain amount of characters for UI - E.g. Speed: Very Fast 
-
 * Placeholder references like %{race}
 * #Fuzzy comments
 * Context using pipes – e.g. speed|Very Fast
