@@ -37,7 +37,7 @@ Windows/Linux/Mac:
 * Posting a PR with the translation on github (Ex. Github Desktop for Windows.)
 
 * Usage of Poedit:
-* * Set Poedit to automatically compile to mo when saving
+* * Set Poedit to NOT automatically compile to mo when saving
 * * Warnings and what to ignore (e.g. strings starting with % will give warning but can be ignored)
 
 _In case compiling to .mo using makefile is still necessary:_
