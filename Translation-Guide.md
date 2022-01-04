@@ -26,7 +26,7 @@ Terminology:
 Info:
 
 * Currently non-English accents and characters will be replaced with white space (or not?)
-* * You should still make the translation using the language specific characters so that no change is needed when the characters are supported.
+  * You should still make the translation using the language specific characters so that no change is needed when the characters are supported.
 * The recent language select implementation by ihhub
 * Setting language using fheroes.cfg in /appdata/fheroes2
 
@@ -37,8 +37,8 @@ Windows/Linux/Mac:
 * Posting a PR with the translation on github (Ex. Github Desktop for Windows.)
 
 * Usage of Poedit:
-* * Set Poedit to NOT automatically compile to mo when saving
-* * Warnings and what to ignore (e.g. strings starting with % will give warning but can be ignored)
+  * Set Poedit to NOT automatically compile to mo when saving
+  * Warnings and what to ignore (e.g. strings starting with % will give warning but can be ignored)
 
 _In case compiling to .mo using makefile is still necessary:_
 
@@ -67,8 +67,8 @@ Mac:
 
 ## Current limitations:
 
-* •	Upper case for creatures E.g. The Dwarves do 15 points of damage.
-* •	Noun genders - 
+* Upper case for creatures E.g. The Dwarves do 15 points of damage.
+* Noun genders - English only uses "The" while other languages have genders like Italian Il/Lo/La/L'/I/Gli/Le
 
 ## Contributors for the various languages:
 
